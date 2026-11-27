@@ -18,6 +18,11 @@ In development, currently in private beta testing. A public release is planned.
 
 SmartLootForever is made with AI assistance — stated up front, no surprises.
 
+## Credits
+
+- Data from ForeverDB.net — https://foreverdb.net
+- Painted dungeon maps by Santiago Reyes, used with permission — https://sreyesmaps.com/
+
 ## License
 
 GPL-3.0 — see [LICENSE](LICENSE).
